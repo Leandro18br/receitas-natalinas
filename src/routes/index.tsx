@@ -77,7 +77,7 @@ function Index() {
       <details><summary>O material é físico ou digital?</summary><p>É um produto digital. Não há envio de livro físico.</p></details>
     </div></section>
 
-    <section className="final-cta"><div className="final-books"><BookMockup volume={volumes[0]} small/><BookMockup volume={volumes[1]} small/><BookMockup volume={volumes[2]} small/></div><span className="eyebrow light">O NATAL É FEITO DE MOMENTOS</span><h2>Seu Natal merece uma ceia especial. Comece a organizar a sua!</h2><p>Reúna suas ideias, escolha suas receitas e tenha mais praticidade para preparar momentos especiais com quem você ama.</p><a className="button button-gold" href="#ofertas">QUERO MINHA CEIA SEM COMPLICAÇÃO <ArrowRight size={17}/></a></section>
+    <section className="final-cta"><div className="final-books"><BookMockup volume={volumes[0]!} small/><BookMockup volume={volumes[1]!} small/><BookMockup volume={volumes[2]!} small/></div><span className="eyebrow light">O NATAL É FEITO DE MOMENTOS</span><h2>Seu Natal merece uma ceia especial. Comece a organizar a sua!</h2><p>Reúna suas ideias, escolha suas receitas e tenha mais praticidade para preparar momentos especiais com quem você ama.</p><a className="button button-gold" href="#ofertas">QUERO MINHA CEIA SEM COMPLICAÇÃO <ArrowRight size={17}/></a></section>
     <footer><span>Receitas Natalinas da Vovó</span><small>Produto digital · © {new Date().getFullYear()}</small></footer>
   </main>;
 }
