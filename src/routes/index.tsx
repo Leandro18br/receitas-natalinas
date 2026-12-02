@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useRef } from "react";
+import { useRef, type RefObject } from "react";
 import { ArrowLeft, ArrowRight, BookOpen, CalendarDays, Check, ChefHat, Clock3, Gift, Heart, ListChecks, ShoppingBasket, Sparkles, Utensils, Wine, X } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -33,7 +33,7 @@ function BookMockup({volume,small=false}:{volume:typeof volumes[number],small?:b
 function Index() {
   const volumeRail = useRef<HTMLDivElement>(null);
   const foodRail = useRef<HTMLDivElement>(null);
-  const move = (ref:React.RefObject<HTMLDivElement|null>,dir:number) => ref.current?.scrollBy({left:dir* Math.max(260,ref.current.clientWidth*.72),behavior:"smooth"});
+  const move = (ref:RefObject<HTMLDivElement|null>,dir:number) => ref.current?.scrollBy({left:dir* Math.max(260,ref.current.clientWidth*.72),behavior:"smooth"});
   return <main className="christmas-page">
     <div className="topline"><span>✦</span> UM NATAL MAIS SABOROSO COMEÇA AQUI <span>✦</span></div>
     <header className="site-header"><a href="#inicio" className="brand"><span className="brand-mark">✧</span><span>Receitas Natalinas <b>da Vovó</b></span></a><nav><a href="#colecao">A coleção</a><a href="#beneficios">Benefícios</a><a href="#ofertas">Ofertas</a></nav><a className="header-cta" href="#ofertas">Ver ofertas <ArrowRight size={15}/></a></header>
